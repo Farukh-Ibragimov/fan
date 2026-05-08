@@ -1,0 +1,23 @@
+body {
+    height: 100vh;
+    background: black;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.fan {
+    height: 100%;
+    position: relative;
+}
+.fan:hover {
+    cursor: pointer;
+}
+.block {
+    width: 100px;
+    height: 100vh;
+    background: hsl(0, 100%, 50%);
+    transform-origin: bottom;
+    position: absolute;
+    left: 50%;
+    transition: .5s;
+}
